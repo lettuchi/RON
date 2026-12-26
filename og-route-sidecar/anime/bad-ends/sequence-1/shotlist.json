@@ -1,0 +1,110 @@
+{
+  "_comment": "Sequence 1 of the woven bad-endings anime. Toa runs out of the office, the rain bad end begins, Kaoru saves her, and he takes her back to the Magistracy. Storyboard only.",
+  "config": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "duration": 48.0,
+    "status": "storyboard_only",
+    "sequence": 1,
+    "treatment": "og-route-sidecar/anime/bad-ends/sequence-1/treatment.md",
+    "contact_sheet": "og-route-sidecar/anime/bad-ends/sequence-1/contact-sheet.png",
+    "default_transition": "dissolve",
+    "default_xf": 0.45,
+    "letterbox_frac": 0.055,
+    "vignette": true,
+    "grain": 0.06,
+    "grade": "warm_noir"
+  },
+  "audio_cues": [
+    { "start": 0.0, "file": "og-route-sidecar/anime/bad-ends/audio/bad_end_rain.mp3", "note": "Leave office through rain alone" },
+    { "start": 18.0, "file": "og-route-sidecar/anime/bad-ends/audio/bad_end_brothel.mp3", "note": "Alley, ronin, Kaoru arrives" },
+    { "start": 34.0, "file": "og-route-sidecar/anime/bad-ends/audio/bad_ending.mp3", "note": "Rescue, escort, return" }
+  ],
+  "shots": [
+    {
+      "id": "q1_s01_leave_office",
+      "start": 0.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/01-leave-office.png",
+      "motion": "kb_in",
+      "transition": "fade",
+      "subtitle": "No seal. No patron."
+    },
+    {
+      "id": "q1_s02_corridor",
+      "start": 4.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/02-corridor-lost.png",
+      "motion": "kb_pan_l",
+      "subtitle": "Pride first. The hall lets her out."
+    },
+    {
+      "id": "q1_s03_rain_run",
+      "start": 8.5,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/03-rain-run.png",
+      "motion": "kb_pan_r",
+      "subtitle": "Lanterns bleed orange into black water"
+    },
+    {
+      "id": "q1_s04_rain_alone",
+      "start": 13.5,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/04-rain-alone.png",
+      "motion": "kb_out",
+      "subtitle": "Past the lamplight the city is only rain"
+    },
+    {
+      "id": "q1_s05_alley",
+      "start": 18.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/05-alley-crying.png",
+      "motion": "kb_in",
+      "transition": "fade",
+      "subtitle": "Crane do not break in public"
+    },
+    {
+      "id": "q1_s06_ronin",
+      "start": 23.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/06-ronin.png",
+      "motion": "kb_in",
+      "subtitle": "Wrong quarter for a Crane without a chop"
+    },
+    {
+      "id": "q1_s07_kaoru_arrives",
+      "start": 28.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/07-kaoru-arrives.png",
+      "motion": "kb_in",
+      "subtitle": "Boots that do not hurry"
+    },
+    {
+      "id": "q1_s08_kaoru_saves",
+      "start": 33.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/08-kaoru-saves.png",
+      "motion": "kb_in",
+      "transition": "fade",
+      "subtitle": "She is not inventory"
+    },
+    {
+      "id": "q1_s09_escort",
+      "start": 38.5,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/09-escort-back.png",
+      "motion": "kb_pan_l",
+      "subtitle": "Escort, not pardon"
+    },
+    {
+      "id": "q1_s10_return",
+      "start": 43.5,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-1/stills/10-return-magistracy.png",
+      "motion": "kb_settle",
+      "transition": "fade",
+      "subtitle": "Back under his roof. The seal still unwritten."
+    }
+  ]
+}
