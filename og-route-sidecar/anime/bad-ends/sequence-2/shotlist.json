@@ -1,0 +1,123 @@
+{
+  "_comment": "Sequence 2 of the woven bad-endings anime. After the Sequence 1 return, Kaoru keeps Toa as his private dancer and collects the night as punishment: he strips her, then keeps her warm with sex. One scene. NovelAI stills generated under sequence-2/stills/. Venice animation not started.",
+  "config": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "duration": 60.0,
+    "status": "storyboard_only",
+    "sequence": 2,
+    "heat": "between_tasteful_r18_and_full_explicit_anatomy",
+    "treatment": "og-route-sidecar/anime/bad-ends/sequence-2/treatment.md",
+    "heat_lock": "og-route-sidecar/anime/bad-ends/heat-lock.md",
+    "contact_sheet": "og-route-sidecar/anime/bad-ends/sequence-2/contact-sheet.png",
+    "default_transition": "dissolve",
+    "default_xf": 0.45,
+    "letterbox_frac": 0.055,
+    "vignette": true,
+    "grain": 0.06,
+    "grade": "warm_noir",
+    "stills_status": "generated",
+    "generation": "novelai_stills"
+  },
+  "audio_cues": [
+    { "start": 0.0, "file": "og-route-sidecar/anime/bad-ends/audio/bad_end_punishment.mp3", "note": "Screen closes, blank seal, private dancer, punishment terms" },
+    { "start": 22.0, "file": "og-route-sidecar/anime/bad-ends/audio/bad_end_punishment.mp3", "note": "Strip, rain-cold, kept warm, intimate contact, sex as warmth" },
+    { "start": 54.0, "file": "og-route-sidecar/anime/bad-ends/audio/bad_end_punishment.mp3", "note": "Afterglow; bed thins; seal still unwritten" }
+  ],
+  "shots": [
+    {
+      "id": "q2_s01_screen_closes",
+      "start": 0.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/01-screen-closes.png",
+      "plate_status": "generated",
+      "motion": "kb_in",
+      "transition": "fade",
+      "subtitle": "Back under his roof. The screen closes."
+    },
+    {
+      "id": "q2_s02_seal_blank",
+      "start": 5.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/02-seal-blank.png",
+      "plate_status": "generated",
+      "motion": "kb_in",
+      "subtitle": "The seal stays unwritten."
+    },
+    {
+      "id": "q2_s03_private_dancer",
+      "start": 10.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/03-private-dancer.png",
+      "plate_status": "generated",
+      "motion": "kb_pan_l",
+      "subtitle": "Audience of one. Private dancer."
+    },
+    {
+      "id": "q2_s04_punishment_terms",
+      "start": 16.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/04-punishment-terms.png",
+      "plate_status": "generated",
+      "motion": "kb_in",
+      "subtitle": "Desk, seal, and consequences."
+    },
+    {
+      "id": "q2_s05_strip_obi",
+      "start": 22.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/05-strip-obi.png",
+      "plate_status": "generated",
+      "motion": "kb_in",
+      "transition": "fade",
+      "subtitle": "He strips the rain off her."
+    },
+    {
+      "id": "q2_s06_rain_cold",
+      "start": 28.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/06-rain-cold.png",
+      "plate_status": "generated",
+      "motion": "kb_out",
+      "subtitle": "Rain-cold. Unclothed. Adult."
+    },
+    {
+      "id": "q2_s07_kept_warm",
+      "start": 34.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/07-kept-warm.png",
+      "plate_status": "generated",
+      "motion": "kb_in",
+      "subtitle": "He keeps her warm."
+    },
+    {
+      "id": "q2_s08_intimate_contact",
+      "start": 40.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/08-intimate-contact.png",
+      "plate_status": "generated",
+      "motion": "kb_in",
+      "subtitle": "Explicitly intimate. Otome frame."
+    },
+    {
+      "id": "q2_s09_sex_warmth",
+      "start": 46.5,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/09-sex-warmth.png",
+      "plate_status": "generated",
+      "motion": "kb_settle",
+      "subtitle": "Sex as warmth. Anatomy stays off the crop."
+    },
+    {
+      "id": "q2_s10_afterglow",
+      "start": 54.0,
+      "technique": "procedural",
+      "plate": "og-route-sidecar/anime/bad-ends/sequence-2/stills/10-afterglow.png",
+      "plate_status": "generated",
+      "motion": "kb_settle",
+      "transition": "fade",
+      "subtitle": "Warm. Kept. The seal still unwritten."
+    }
+  ]
+}
